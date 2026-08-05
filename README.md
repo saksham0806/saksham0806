@@ -11,13 +11,13 @@
 
 ---
 
-### 🧰 Tech I work with
+## Tech I work with
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,cpp,js,ts,react,nodejs,flask,postgres,mongodb,docker,git,linux&perline=8" alt="Tech stack">
 </p>
 
-### 🔭 What I'm building
+## What I'm building
 
 | Project | What it does | Stack |
 | --- | --- | --- |
@@ -28,12 +28,24 @@
 | [steam-recommender-system](https://github.com/saksham0806/steam-recommender-system) | Game recommendations from play data | Python · ML |
 | [Trading-Simulator](https://github.com/saksham0806/Trading-Simulator) | Paper-trading simulator | JavaScript |
 
-### 📊 GitHub stats
+## What I focus on
+
+- **Retrieval & LLM apps** — chunking, embeddings, vector search, grounding answers in real documents
+- **Applied ML** — recommender systems, classification on messy biological and behavioural data
+- **Full-stack delivery** — shipping the model behind an actual UI, not just a notebook
+- **Fundamentals** — sockets, threads and memory in C++, because the abstractions leak eventually
+
+## My specializations
+
+`agentic workflows` · `evaluation for RAG` · `vector database internals` · `MLOps & deployment`
+
+## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=saksham0806&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats">
+  <!-- <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=saksham0806&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"> -->
   <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=saksham0806&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
 </p>
+
 
 ---
 
