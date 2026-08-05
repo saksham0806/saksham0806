@@ -31,8 +31,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saksham0806&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saksham0806&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=saksham0806&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=saksham0806&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
 </p>
 
 ---
